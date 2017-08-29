@@ -1,9 +1,10 @@
-One Way Binding setup can be illustrated in one simple [commit]()
+One Way Binding setup can be illustrated in one simple [commit](https://github.com/mpnsk/CookbookAndroid/commit/4304b2004ce30a4fece71768ab15aa57b7e33cb2)
 
 The important parts are
 
 * enable DataBinding in gradle
 * move the XML namespace android prefix attribute (`xmlns:android`) to a all embracing top-level `<layout>` tag, create one if need be
 * *build the project once!*
-* get the newly generated PascalCased XxYyBinding class from `DataBindingUtil.setContentView(this, layout)`. *Not* its super class ViewDataBinding!
-* have access to every widget with an id in your layout from said Binding class
+* get the newly generated PascalCased XxYyBinding class from `DataBindingUtil.setContentView(this, layout)`. *Not* its super class ViewDataBinding! The XxYyBinding class gets its name from the snake_cased xx_yy.xml layout
+
+* have access to every widget identified by id in your layout from said Binding
