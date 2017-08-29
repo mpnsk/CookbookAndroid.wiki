@@ -1,1 +1,1 @@
-//TODO
+The basic setup for Two-Way DataBinding is the same as described for One-Way: [example](https://github.com/mpnsk/CookbookAndroid/commit/87b13b01e4bd7dae4d453fbba694bb7d592e9609)
