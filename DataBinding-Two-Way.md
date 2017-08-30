@@ -4,12 +4,7 @@ To enable DataBinding the *other* way, you need your Data to be able to be obser
 
 The official Android docs describe how to write it either as [Observable Object](https://developer.android.com/topic/libraries/data-binding/index.html#observable_objects) or as having [ObeservableFields](https://developer.android.com/topic/libraries/data-binding/index.html#observablefields)
 
-Then you need to set your observable Object to the variable in your view through the *Binding class:
-```java
-ActivityMainBinding binding = ...
-binding.setMyData(new MyObservableObject());
-```
-and in your xml layout:
+Now when you create a variable in your xml layout:
 ```xml
 <data>
     <variable 
@@ -17,12 +12,18 @@ and in your xml layout:
         type="com.paunoski.manuel.databinding_two_way.MyObservableObject" />
 </data>
 ```
+you can connect your observable Object to it through the method your *Binding class generates:
+```java
+ActivityMainBinding binding = ...
+binding.setMyData(new MyObservableObject());
+```
+
 where `myData` may be any camelCased name
 
 
 ___
 
-note that you can't change bound Views directly once they are bound 
+note that you can't change a Views content directly through the View once it is bound 
 ```java
-binding.editText.setText("this doesn't work any more");
+binding.editText.setText("now this doesn't work any more");
 ```
