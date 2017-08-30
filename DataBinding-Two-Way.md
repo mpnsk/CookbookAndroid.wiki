@@ -12,10 +12,15 @@ binding.setMyData(new MyObservableObject());
 and in your xml layout:
 ```xml
 <data>
-    <variable name="myData" type="com.paunoski.manuel.databinding_two_way.MyObservableObject" />
+    <variable 
+        name="myData" 
+        type="com.paunoski.manuel.databinding_two_way.MyObservableObject" />
 </data>
 ```
 where `myData` may be any camelCased name
+
+
+___
 
 note that you can't change bound Views directly once they are bound 
 ```java
