@@ -17,3 +17,7 @@ and in your xml layout:
 ```
 where `myData` may be any camelCased name
 
+note that you can't change bound Views directly once they are bound 
+```java
+binding.editText.setText("this doesn't work any more");
+```
